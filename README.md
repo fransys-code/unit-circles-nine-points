@@ -1,5 +1,7 @@
 # Nine points carry at most 20 unit circles
 
+> **Maintained copy:** this project now lives in [fransys-code/math-theorems](https://github.com/fransys-code/math-theorems/tree/main/unit-circles-nine-points). This repository is kept unchanged so that existing links keep working.
+
 Let **a(n)** be the largest number of distinct circles of radius 1 that can each pass through at
 least 3 points of a set of n points in the plane ([OEIS A003829](https://oeis.org/A003829);
 [Erdős problem #104](https://www.erdosproblems.com/104) asks for its growth). The known values are
