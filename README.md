@@ -2,6 +2,8 @@
 
 > **Maintained copy:** this project now lives in [fransys-code/math-theorems](https://github.com/fransys-code/math-theorems/tree/main/unit-circles-nine-points). This repository is kept unchanged so that existing links keep working.
 
+> **Erratum (17 December 2026):** `exclude_21.py` in this repository has a scaling bug (it writes the right-hand side 1 instead of den²). The result a(9) = 20 is unchanged; the corrected script and the erratum are in [math-theorems, PROOF.md §2.3](https://github.com/fransys-code/math-theorems/blob/main/unit-circles-nine-points/PROOF.md#23-twenty-one-of-the-22-structures-exclude_21py).
+
 Let **a(n)** be the largest number of distinct circles of radius 1 that can each pass through at
 least 3 points of a set of n points in the plane ([OEIS A003829](https://oeis.org/A003829);
 [Erdős problem #104](https://www.erdosproblems.com/104) asks for its growth). The known values are
