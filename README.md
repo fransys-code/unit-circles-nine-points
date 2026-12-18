@@ -4,6 +4,8 @@
 
 > **Erratum (17 December 2026):** `exclude_21.py` in this repository has a scaling bug (it writes the right-hand side 1 instead of den²). The result a(9) = 20 is unchanged; the corrected script and the erratum are in [math-theorems, PROOF.md §2.3](https://github.com/fransys-code/math-theorems/blob/main/unit-circles-nine-points/PROOF.md#23-twenty-one-of-the-22-structures-exclude_21py).
 
+> **Correction (18 December 2026):** the value a(9) = 20 is not new, contrary to what is said below. S. Mahajan and P. Chopra published it in July 2026 ([page](https://siddhartha-mahajan.github.io/math/a003829-unit-circles/)); this repository gives another proof. The bounds for a(10) are superseded: the [erdos-frontier-atlas](https://github.com/techno-optimist/erdos-frontier-atlas) announces a(10) = 25 (December 2026). See the maintained copy for details.
+
 Let **a(n)** be the largest number of distinct circles of radius 1 that can each pass through at
 least 3 points of a set of n points in the plane ([OEIS A003829](https://oeis.org/A003829);
 [Erdős problem #104](https://www.erdosproblems.com/104) asks for its growth). The known values are
